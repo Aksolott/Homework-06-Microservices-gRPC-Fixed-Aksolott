@@ -1,0 +1,10 @@
+pyproject.toml
+custom_service/__init__.py
+custom_service/client.py
+custom_service/server.py
+lifeos_grpc_service.egg-info/PKG-INFO
+lifeos_grpc_service.egg-info/SOURCES.txt
+lifeos_grpc_service.egg-info/dependency_links.txt
+lifeos_grpc_service.egg-info/entry_points.txt
+lifeos_grpc_service.egg-info/requires.txt
+lifeos_grpc_service.egg-info/top_level.txt

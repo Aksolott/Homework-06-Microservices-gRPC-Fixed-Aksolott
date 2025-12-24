@@ -1,0 +1,22 @@
+[project]
+name = "lifeos-grpc-service"
+version = "0.1.0"
+description = "Vital Signs gRPC Service for Life OS"
+authors = [
+    {name = "Student", email = "student@example.com"}
+]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "grpcio>=1.62.0",
+    "protobuf>=4.25.0",
+    "grpcio-tools>=1.62.0"
+]
+
+[project.scripts]
+vital-signs-server = "custom_service.server:main"
+vital-signs-client = "custom_service.client:main"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"

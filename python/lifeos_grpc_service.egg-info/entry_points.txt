@@ -1,0 +1,3 @@
+[console_scripts]
+vital-signs-client = custom_service.client:main
+vital-signs-server = custom_service.server:main
